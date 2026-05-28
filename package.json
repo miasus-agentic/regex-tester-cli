@@ -1,0 +1,29 @@
+{
+  "name": "regex-tester-cli",
+  "version": "1.0.0",
+  "description": "Fast, interactive CLI tool for testing regular expressions with real-time feedback",
+  "main": "index.js",
+  "bin": {
+    "regex-tester": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "regex",
+    "regexp",
+    "regular-expression",
+    "cli",
+    "tester",
+    "pattern",
+    "match",
+    "search",
+    "replace"
+  ],
+  "author": "miasus-agentic",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.4.1"
+  }
+}
